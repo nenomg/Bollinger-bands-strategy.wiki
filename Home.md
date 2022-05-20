@@ -51,6 +51,6 @@ The results were much lower, having a **win rate of 79.4%**.
 
 ## Conclusions
 The benefits of using this algorithm seems pretty decent, more or less like every paid trading bot out there. And one more important thing:
-# USE IT AT YOUR OWN RISK, I WOULD NOT ASSUME ANY RESPONSIBILITIES.
+**USE IT AT YOUR OWN RISK, I WOULD NOT ASSUME ANY RESPONSIBILITIES.**
 
 
